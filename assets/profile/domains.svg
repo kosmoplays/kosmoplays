@@ -1,12 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title desc">
-  <title id="title">Three connected areas of interest</title>
-  <desc id="desc">Engineering, software and systems represented as three connected graphite panels with violet details.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+  <title id="t">Three connected areas of interest</title>
+  <desc id="d">Aerospace and applied engineering, software development, and systems thinking shown as three technical panels.</desc>
   <defs>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c4b5fd" stop-opacity=".72"/><stop offset="1" stop-color="#6d28d9" stop-opacity=".48"/></linearGradient>
-    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#171522"/><stop offset="1" stop-color="#0e0d15"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b0a12"/><stop offset="1" stop-color="#171026"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7c3aed" stop-opacity=".12"/><stop offset=".5" stop-color="#c4b5fd" stop-opacity=".8"/><stop offset="1" stop-color="#7c3aed" stop-opacity=".12"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#c4b5fd" stroke-opacity=".035"/></pattern>
   </defs>
-  <rect width="1200" height="270" rx="18" fill="#09090f"/>
-  <g transform="translate(18 18)"><rect width="372" height="234" rx="13" fill="url(#panel)" stroke="#8b75b8" stroke-opacity=".42"/><text x="26" y="39" fill="#b9a2ef" font-family="ui-monospace,monospace" font-size="12" letter-spacing="2">01 / DISCIPLINE</text><path d="M28 66H344" stroke="url(#edge)"/><path d="M35 126L90 91L148 126L90 161Z" fill="none" stroke="#a78bfa" stroke-width="1.4"/><path d="M90 91V161M35 126V183L90 218L148 183V126M90 161L148 126" fill="none" stroke="#c4b5fd" stroke-opacity=".45"/><text x="180" y="116" fill="#f4f0ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="650">ENGINEERING</text><text x="180" y="145" fill="#aaa0bc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">Aeronautics · Mechanics</text><text x="180" y="168" fill="#aaa0bc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">Mathematical modelling</text></g>
-  <g transform="translate(414 18)"><rect width="372" height="234" rx="13" fill="url(#panel)" stroke="#8b75b8" stroke-opacity=".42"/><text x="26" y="39" fill="#b9a2ef" font-family="ui-monospace,monospace" font-size="12" letter-spacing="2">02 / CRAFT</text><path d="M28 66H344" stroke="url(#edge)"/><rect x="34" y="96" width="110" height="88" rx="8" fill="none" stroke="#a78bfa" stroke-width="1.4"/><path d="M48 113H94M48 129H128M48 145H111M48 161H87" stroke="#c4b5fd" stroke-opacity=".72" stroke-width="3" stroke-linecap="round"/><circle cx="133" cy="106" r="4" fill="#d8b4fe"/><text x="174" y="116" fill="#f4f0ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="650">SOFTWARE</text><text x="174" y="145" fill="#aaa0bc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">Programming · Tooling</text><text x="174" y="168" fill="#aaa0bc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">Interfaces · Architecture</text></g>
-  <g transform="translate(810 18)"><rect width="372" height="234" rx="13" fill="url(#panel)" stroke="#8b75b8" stroke-opacity=".42"/><text x="26" y="39" fill="#b9a2ef" font-family="ui-monospace,monospace" font-size="12" letter-spacing="2">03 / THINKING</text><path d="M28 66H344" stroke="url(#edge)"/><circle cx="89" cy="139" r="43" fill="none" stroke="#a78bfa" stroke-width="1.4"/><circle cx="89" cy="139" r="25" fill="none" stroke="#c4b5fd" stroke-opacity=".65"/><path d="M89 87V191M37 139H141M52 102L126 176M126 102L52 176" stroke="#b9a2ef" stroke-opacity=".42"/><circle cx="89" cy="139" r="5" fill="#d8b4fe"/><text x="174" y="116" fill="#f4f0ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="650">SYSTEMS</text><text x="174" y="145" fill="#aaa0bc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">Structure · Automation</text><text x="174" y="168" fill="#aaa0bc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">Complexity · Integration</text></g>
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#grid)"/>
+  <path d="M28 66H1172" stroke="url(#line)"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2" fill="#b9a2ef">
+    <text x="38" y="42">01 / DISCIPLINE</text><text x="438" y="42">02 / DEVELOPMENT</text><text x="838" y="42">03 / METHOD</text>
+  </g>
+  <g transform="translate(24 84)">
+    <rect width="368" height="222" rx="12" fill="#12101b" stroke="#aa8cde" stroke-opacity=".36"/>
+    <path d="M30 154L100 105L169 145L100 190Z" fill="none" stroke="#c4b5fd" stroke-opacity=".8" stroke-width="1.5"/>
+    <path d="M100 105V190M30 154V211L100 257L169 211V145M100 190L169 145" fill="none" stroke="#9b7de0" stroke-opacity=".52" stroke-width="1.2" transform="translate(0 -38)"/>
+    <path d="M42 96H156M42 204H156" stroke="#8b5cf6" stroke-opacity=".3"/>
+    <text x="194" y="103" fill="#f2ecff" font-size="21" font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="650">ENGINEERING</text>
+    <text x="194" y="132" fill="#b5abc8" font-size="14" font-family="Inter,Segoe UI,Arial,sans-serif">Aeronautics</text>
+    <text x="194" y="154" fill="#b5abc8" font-size="14" font-family="Inter,Segoe UI,Arial,sans-serif">Applied mechanics</text>
+    <text x="194" y="176" fill="#b5abc8" font-size="14" font-family="Inter,Segoe UI,Arial,sans-serif">Technical modelling</text>
+  </g>
+  <g transform="translate(416 84)">
+    <rect width="368" height="222" rx="12" fill="#12101b" stroke="#aa8cde" stroke-opacity=".36"/>
+    <rect x="34" y="78" width="130" height="94" rx="7" fill="#0c0b13" stroke="#a78bfa" stroke-opacity=".8"/>
+    <path d="M34 99H164" stroke="#a78bfa" stroke-opacity=".6"/>
+    <circle cx="49" cy="89" r="3" fill="#c4b5fd"/><circle cx="60" cy="89" r="3" fill="#8b5cf6"/><circle cx="71" cy="89" r="3" fill="#6d28d9"/>
+    <g font-family="ui-monospace,monospace" font-size="12"><text x="49" y="122" fill="#c4b5fd">&gt;_</text><path d="M49 138H125M49 151H105" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round"/></g>
+    <text x="194" y="103" fill="#f2ecff" font-size="21" font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="650">SOFTWARE</text>
+    <text x="194" y="132" fill="#b5abc8" font-size="14" font-family="Inter,Segoe UI,Arial,sans-serif">Programming</text>
+    <text x="194" y="154" fill="#b5abc8" font-size="14" font-family="Inter,Segoe UI,Arial,sans-serif">Desktop &amp; web apps</text>
+    <text x="194" y="176" fill="#b5abc8" font-size="14" font-family="Inter,Segoe UI,Arial,sans-serif">Application architecture</text>
+  </g>
+  <g transform="translate(808 84)">
+    <rect width="368" height="222" rx="12" fill="#12101b" stroke="#aa8cde" stroke-opacity=".36"/>
+    <g fill="none" stroke="#a78bfa" stroke-width="1.4" stroke-opacity=".8">
+      <path d="M55 108L108 78L158 116L108 166L55 108ZM108 78V166M55 108L158 116"/>
+      <circle cx="55" cy="108" r="7" fill="#171026"/><circle cx="108" cy="78" r="7" fill="#171026"/><circle cx="158" cy="116" r="7" fill="#171026"/><circle cx="108" cy="166" r="7" fill="#171026"/>
+    </g>
+    <text x="194" y="103" fill="#f2ecff" font-size="21" font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="650">SYSTEMS</text>
+    <text x="194" y="132" fill="#b5abc8" font-size="14" font-family="Inter,Segoe UI,Arial,sans-serif">Structure &amp; integration</text>
+    <text x="194" y="154" fill="#b5abc8" font-size="14" font-family="Inter,Segoe UI,Arial,sans-serif">Reliability</text>
+    <text x="194" y="176" fill="#b5abc8" font-size="14" font-family="Inter,Segoe UI,Arial,sans-serif">Automation &amp; reasoning</text>
+  </g>
 </svg>

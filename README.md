@@ -1,61 +1,56 @@
 <p align="center">
-  <img src="./assets/profile/hero.svg" alt="kosmoplays — Engineering / Software / Systems" width="100%" />
+  <img src="./assets/profile/hero.gif" width="100%" alt="Kosmoplays — an animated graphite and violet engineering-inspired banner." />
 </p>
 
 <p align="center">
-  <strong>Aerospace engineering student · Software developer · Systems enthusiast</strong><br />
-  <sub>Learning deeply. Designing deliberately. Building with intent.</sub>
+  <samp>ENGINEERING&nbsp; / &nbsp;SOFTWARE&nbsp; / &nbsp;SYSTEMS</samp><br />
+  <sub>Curiosity-driven work at the intersection of physical and digital systems.</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/kosmoplays">GitHub</a>
-  &nbsp;·&nbsp; <a href="https://github.com/kosmoplays?tab=repositories">Repositories</a>
+  <a href="https://github.com/kosmoplays">PROFILE</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/kosmoplays?tab=repositories">PUBLIC REPOSITORIES</a>
 </p>
 
 ---
 
-## 01 / PROFILE
+## About
 
-I’m an **Aerospace Engineering student** interested in the way complex things are designed, modelled and built — from physical systems to software.
+I'm an **Aerospace Engineering student** interested in how complex systems are understood, designed and built. I enjoy moving between engineering problems and software: breaking a problem down, understanding its constraints, and turning the result into something practical.
 
-My work sits between engineering and computing: understanding a problem, breaking it into systems, and developing practical solutions with care for structure, reliability and usability.
-
-I value **clear architecture, thoughtful design, technical depth and useful results** over unnecessary complexity.
+My approach is deliberate: clear structure, sound reasoning, reliability and respect for the person using the result. I value projects that solve a real problem more than technology for its own sake.
 
 <p align="center">
-  <img src="./assets/profile/domains.svg" alt="Engineering, software and systems — three connected areas of interest" width="100%" />
+  <img src="./assets/profile/domains.svg" width="100%" alt="Three areas that shape my interests: aerospace and applied engineering, software development, and systems thinking." />
 </p>
 
-## 02 / TECHNICAL TOOLKIT
+## Technical toolkit
 
-A deliberately small list of tools I can currently stand behind. This is a snapshot, not a claim of equal expertise in every item; I’ll expand it as the public portfolio grows.
+A snapshot of technologies I've used across software development and technical work. This is **not** a proficiency ranking; depth and frequency vary by tool.
 
-| Area | Tools and technologies |
+| Area | Technologies |
 |:--|:--|
-| **Programming** | Rust · TypeScript · MATLAB |
-| **Desktop & interfaces** | Tauri · React |
-| **Engineering & technical work** | SolidWorks · LaTeX |
-| **Development workflow** | Git · GitHub |
+| **Programming languages** | Rust · TypeScript · Java · JavaScript |
+| **Application & web development** | React · Next.js · Tauri · HTML · CSS |
+| **Build & development workflow** | Git · GitHub Actions · Gradle |
+| **Configuration & documentation** | JSON · YAML · TOML · Markdown |
 
-## 03 / AREAS OF INTEREST
+## How I approach problems
 
-- **Aeronautics & engineering** — mechanics, mathematical modelling, technical design and simulation.
-- **Software development** — systems programming, desktop applications, interfaces and maintainable architecture.
-- **Systems thinking** — modularity, automation, reliability, privacy and understanding how components behave together.
+<p align="center">
+  <img src="./assets/profile/method.svg" width="100%" alt="A four-step approach: understand the problem, model the solution, build it, then verify and refine it." />
+</p>
 
-## 04 / CURRENT WORK
+I prefer to understand a problem before choosing a tool. I try to make decisions explicit, keep systems understandable, test the important paths and revisit earlier assumptions when evidence changes.
 
-Most independent development is kept private while it is being designed and built. Public projects will be presented here when they are ready to be shared responsibly, with proper documentation and a clear explanation of their engineering decisions.
+## Current direction
 
-## 05 / PRINCIPLES
-
-| `01` Understand first | `02` Design deliberately | `03` Build responsibly |
-|:--|:--|:--|
-| Start from the problem and its constraints. | Prefer coherent systems over disconnected features. | Treat reliability, privacy and maintainability as part of the design. |
+Most independent work is kept private while it is being designed and tested. I'll share selected projects when they are ready to be documented responsibly, with enough context for others to understand what they do and how they work.
 
 ---
 
 <p align="center">
-  <sub><strong>KOSMOPLAYS</strong> &nbsp; / &nbsp; Independent work in engineering and software</sub><br />
-  <sub>Curiosity · Precision · Construction</sub>
+  <sub><strong>KOSMOPLAYS</strong> &nbsp;·&nbsp; Independent work in engineering and software</sub><br />
+  <sub>Understand deeply. Build deliberately.</sub>
 </p>

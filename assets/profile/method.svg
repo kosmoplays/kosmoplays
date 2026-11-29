@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-labelledby="t d">
+  <title id="t">A deliberate problem-solving workflow</title>
+  <desc id="d">Understand, model, build, and verify, connected in a continuous loop.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#100d18"/><stop offset="1" stop-color="#1a1030"/></linearGradient><linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#6d28d9"/><stop offset=".5" stop-color="#c4b5fd"/><stop offset="1" stop-color="#6d28d9"/></linearGradient></defs>
+  <rect width="1200" height="170" rx="16" fill="url(#bg)" stroke="#8b5cf6" stroke-opacity=".28"/>
+  <g font-family="ui-monospace,monospace" font-size="11" fill="#9c8db6" letter-spacing="2"><text x="34" y="32">A REPEATABLE WAY OF WORKING</text></g>
+  <path d="M160 94H1040" stroke="url(#accent)" stroke-width="1.5" stroke-opacity=".65"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle">
+    <g transform="translate(160 94)"><circle r="24" fill="#1c1530" stroke="#b69bfa" stroke-width="1.4"/><text y="5" fill="#e9ddff" font-size="15" font-weight="700">01</text><text y="51" fill="#f4efff" font-size="16" font-weight="650">UNDERSTAND</text><text y="72" fill="#9f96b0" font-size="11">Define the problem</text></g>
+    <g transform="translate(453 94)"><circle r="24" fill="#1c1530" stroke="#a78bfa" stroke-width="1.4"/><text y="5" fill="#e9ddff" font-size="15" font-weight="700">02</text><text y="51" fill="#f4efff" font-size="16" font-weight="650">MODEL</text><text y="72" fill="#9f96b0" font-size="11">Explore constraints</text></g>
+    <g transform="translate(746 94)"><circle r="24" fill="#1c1530" stroke="#a78bfa" stroke-width="1.4"/><text y="5" fill="#e9ddff" font-size="15" font-weight="700">03</text><text y="51" fill="#f4efff" font-size="16" font-weight="650">BUILD</text><text y="72" fill="#9f96b0" font-size="11">Implement deliberately</text></g>
+    <g transform="translate(1040 94)"><circle r="24" fill="#1c1530" stroke="#c4b5fd" stroke-width="1.4"/><text y="5" fill="#e9ddff" font-size="15" font-weight="700">04</text><text y="51" fill="#f4efff" font-size="16" font-weight="650">VERIFY</text><text y="72" fill="#9f96b0" font-size="11">Test, learn, refine</text></g>
+  </g>
+  <g fill="#d8c6ff"><path d="M307 90l8 4-8 4z"/><path d="M600 90l8 4-8 4z"/><path d="M893 90l8 4-8 4z"/></g>
+</svg>
